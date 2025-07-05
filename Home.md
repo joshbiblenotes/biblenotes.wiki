@@ -43,5 +43,20 @@ File | Description
 **Notes on Jehovah's Witnesses**
 File | Description
 --|--|
-<a href="https://github.com/grooveslayer/biblenotes/blob/main/Notes%20on%20Jehovah's%20Witnesses/Jevhovah's_Witness_Notes.odt" target="_blank">Notes on Jehovah's Witnesses</a>|Key problems with the religion
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Notes%20on%20Jehovah's%20Witnesses/Jevhovah's_Witness_Notes.odt" target="_blank">Notes on Jehovah's Witnesses</a>|Key problems with the religion
 
+**Christian Apologetics - Presuppositionalism**
+File | Description
+--|--|
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%20-%20-%20Why%20learn%20Presup.odp" target="_blank">Why presuppositional apologetics?</a>|What is it good for?
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%201%20-%20Assumptions%20%2B%20Your%20Ultimate%20One.odp" target="_blank">Module 1</a>|Assumptions + your ultimate one
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%202%20-%20Building%20a%20POV.odp" target="_blank">Module 2</a>|Building a Point of View of reality
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%203%20-%20Myth%20of%20Neutrality%20%2B%20Common%20Ground.odp" target="_blank">Module 3</a>|The Myth of Neutrality + common ground
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%204%20-%20Refuting%20Materialism.odp" target="_blank">Module 4</a>|Refuting Materialism worldview
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%205%20-%20Reasoning%20with%20Unbelievers.odp" target="_blank">Module 5</a>|Reasoning with unbelievers
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%206%20-%20Knowledge%20%2B%20Morality.odp" target="_blank">Module 6</a>|Knowledge + Morality
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%207%20-%20Refuting%20Dualism.odp" target="_blank">Module 7</a>|Refuting Dualistic worldviews
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%208%20-%20Refuting%20Polytheism.odp" target="_blank">Module 8</a>|Refuting polytheistic worldviews
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%209%20-%20Refuting%20NC%20Montheism.odp" target="_blank">Module 9</a>|Refuting monotheistic worldviews
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%2010%20-%20Objections.odp" target="_blank">Module 10</a>|Answering common Objections
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20Brief%20Summary.png" target="_blank">Chart Overview</a>|A chart that summarizes Christian presuppositionalism
