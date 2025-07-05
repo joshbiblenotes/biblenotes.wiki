@@ -39,6 +39,7 @@ File | Description
 File | Description
 --|--|
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Dispensationalism/Double%20side%20paperv1.3.pdf" target="_blank">It undermines Christianity</a>|Why does Dispensationalism undermine Christianity?
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Dispensationalism/QuestionsForDispensationalism_v2.pdf" target="_blank">Questions for a Dispensationalist</a>|Only Dispensationalism cannot answer these questions
 
 **Notes on Islam**
 File | Description
