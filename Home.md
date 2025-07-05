@@ -24,9 +24,12 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Ezekiel%2040-47%20%2B%20the%20DISP%20premillenial%20temple.pdf" target="_blank">Ezekiel 40-48</a>|Ezekiel 40-48
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Jesus%20the%20true%20Israel.pdf" target="_blank">Jesus is true Israel</a>|Israel does not replace Jesus
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Land%20Promise%20Conditional-20240610.pdf" target="_blank">Land Promise Conditional?</a>|Did God make conditions?
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Heavenly%20Bodies%20Falling.pdf" target="_blank">Matthew 24's Heavenly Bodies</a>|Why Matthew 24's heavenly bodies were metaphors
 
-
-
-
-
+**Slid Decks:**
+File | Description
+--|--|
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Slide%20Decks/Eschatology%20101%20-%201.%20What%20is%20Israel.odp" target="_blank">What is Israel</a>|Why Israel does not always mean Israel
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Slide%20Decks/Eschatology%20101%20-%202.%20Abrahamic%20Covenant.odp" target="_blank">Abrahamic Covenant</a>|Was the covenant made to Abraham fulfilled?
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Slide%20Decks/Eschatology%20101%20-%203.%20Davidic%20Covenant.odp" target="_blank">Davidic Covenant</a>|Was the covenant made with David it fulfilled?
 
