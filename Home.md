@@ -5,6 +5,9 @@ No attribution necessary.
 **Summary PDF Charts:**
 File | Description
 --|--|
-|<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Church%20is%20Israel-20250630.pdf" target="_blank">Church is Israel</a>|One or two peoples of God?
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Church%20is%20Israel-20250630.pdf" target="_blank">Church is Israel</a>|One or two peoples of God?
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Daniel%209-20250526.pdf" target="_blank">Daniel 70 weeks not postponed</a>|Why Jesus is not a false prophet
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Eschatology%20101%20-%201.%20What%20is%20Israel(diagram)-20250526.pdf" target="_blank">What is Israel?</a>|It's one of the most flexible words in the Bible
+
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Calvinism%20-%20P%20refuted.pdf" target="_blank">Calvinism's P refuted</a>|Perseverance of the saints
+
