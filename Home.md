@@ -23,6 +23,7 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Daniel's%2070th%20week%20not%20postponed.pdf" target="_blank">Daniel's 70th week</a>|Not postponed
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Ezekiel%2040-47%20%2B%20the%20DISP%20premillenial%20temple.pdf" target="_blank">Ezekiel 40-48</a>|Ezekiel 40-48
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Jesus%20the%20true%20Israel.pdf" target="_blank">Jesus is true Israel</a>|Israel does not replace Jesus
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Land%20Promise%20Conditional-20240610.pdf" target="_blank">Land Promise Conditional?</a>|Did God make conditions?
 
 
 
