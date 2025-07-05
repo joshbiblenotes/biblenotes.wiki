@@ -10,6 +10,7 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Eschatology%20101%20-%201.%20What%20is%20Israel(diagram)-20250526.pdf" target="_blank">What is Israel?</a>|It's one of the most flexible words in the Bible
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Calvinism%20-%20P%20refuted.pdf" target="_blank">Calvinism's P refuted</a>|TULI(P) - Perseverance of the saints
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Eschatology%20101%20-%202.%20The%20Land%20Promise%20(diagram)-20250526.pdf" target="_blank">The Land Promise</a>|Israel's land promise eternal?
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Eschatology%20101%20-%202.1%20The%20Land%20Unconditional%20(diagram)-20250526.pdf" target="_blank">Land Promise Unconditional?</a>|Does God write blank checks?
 
 
 
