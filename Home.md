@@ -60,3 +60,21 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%209%20-%20Refuting%20NC%20Montheism.odp" target="_blank">Module 9</a>|Refuting monotheistic worldviews
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20A.%20Module%2010%20-%20Objections.odp" target="_blank">Module 10</a>|Answering common Objections
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Presuppositional%20Apologetics/Presup%20Brief%20Summary.png" target="_blank">Chart Overview</a>|A chart that summarizes Christian presuppositionalism
+
+**Book - Cold Case Christianity slide deck lecture presentations**
+File | Description
+--|--|
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter0-Purpose%20of%20the%20Course.pptx" target="_blank">Chapter 0</a>|Purpose of the Course
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter1-don't%20be%20a%20know-it-all.pptx" target="_blank">Chapter 1</a>|don't be a know-it-all
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter2-Learn%20how%20to%20infer.pptx" target="_blank">Chapter 2</a>|Learn how to infer
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter3-Think%20Circumstantially.pptx" target="_blank">Chapter 3</a>|Think Circumstantially
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter4-Test%20Your%20Witnesses.pptx" target="_blank">Chapter 4</a>|Test Your Witnesses
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter5-hang%20on%20every%20word.odp" target="_blank">Chapter 5</a>|hang on every word
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter6-Separate%20Artifacts%20from%20Evidence.pptx" target="_blank">Chapter 6</a>|Separate Artifacts from Evidence
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter7-Resist%20Consipracy%20Theories.pptx" target="_blank">Chapter 7</a>|Resist Consipracy Theories
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter10.1-Prepare%20For%20An%20Attack.pptx" target="_blank">Chapter 10</a>|Prepare For An Attack
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter11-Were%20They%20Present.pptx" target="_blank">Chapter 11</a>|Were They Present
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter12-Were%20They%20Corroborated.pptx" target="_blank">Chapter 12</a>|Were They Corroborated
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter13-Were%20They%20Accurate.pptx" target="_blank">Chapter 13</a>|Were They Accurate
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter14.1-Were%20they%20Biased.pptx" target="_blank">Chapter 14.1</a>|Were they Biased
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Cold%20Case%20Christianity/Chapter14.5(was%209)-Know%20When%20Enough%20Is%20Enough.pptx" target="_blank">Chapter 14.5</a>|Know When Enough Is Enough
