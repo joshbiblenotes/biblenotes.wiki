@@ -26,7 +26,7 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Land%20Promise%20Conditional-20240610.pdf" target="_blank">Land Promise Conditional?</a>|Did God make conditions?
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Heavenly%20Bodies%20Falling.pdf" target="_blank">Matthew 24's Heavenly Bodies</a>|Why Matthew 24's heavenly bodies were metaphors
 
-**Slid Decks:**
+**Slide Decks:**
 File | Description
 --|--|
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Slide%20Decks/Eschatology%20101%20-%201.%20What%20is%20Israel.odp" target="_blank">What is Israel</a>|Why Israel does not always mean Israel
@@ -38,5 +38,10 @@ File | Description
 **Notes on Islam**
 File | Description
 --|--|
-<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Notes%20on%20Islam/Islam_Notes.odt" target="_blank">Zechariah 14</a>|Why the Mount of Olives was split before AD 70
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Notes%20on%20Islam/Islam_Notes.odt" target="_blank">Notes on Islam</a>|Key problems with the religion
+
+**Notes on Jehovah's Witnesses**
+File | Description
+--|--|
+<a href="https://github.com/grooveslayer/biblenotes/blob/main/Notes%20on%20Jehovah's%20Witnesses/Jevhovah's_Witness_Notes.odt" target="_blank">Notes on Jehovah's Witnesses</a>|Key problems with the religion
 
