@@ -12,7 +12,7 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Eschatology%20101%20-%202.%20The%20Land%20Promise%20(diagram)-20250526.pdf" target="_blank">The Land Promise</a>|Israel's land promise eternal?
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Eschatology%20101%20-%202.1%20The%20Land%20Unconditional%20(diagram)-20250526.pdf" target="_blank">Land Promise Unconditional?</a>|Does God write blank checks?
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Eschatology%20101%20-%20Resurrection%20(diagram)-20250604v4.pdf" target="_blank">Resurrection</a>|When are the just and unjust raised?
-<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Ezekiel%2040-48-20250526.pdf" target="_blank">Ezekiel's temple</a>|Why it couldn't be future
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Ezekiel%2040-48-20250526.pdf" target="_blank">Ezekiel's 40-48 temple</a>|Why it couldn't be future
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Matthew%2024%3B1-34%20-%20fulfilled%20or%20not-20250526.pdf" target="_blank">Matthew 24</a>|Why 'this generation' is this generation
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Zechariah%2014-20250526.pdf" target="_blank">Zechariah 14 Fulfilled</a>|The Bible does not teach Jesus will split the mount of Olives
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/messianic_era_kingdom_age_fulfilled_in_new_testament.pdf" target="_blank">Messianic Kingdom Age Fulfillments</a>|Steve Gregg's chart
