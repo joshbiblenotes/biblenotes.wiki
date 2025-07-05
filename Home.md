@@ -35,3 +35,8 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Slide%20Decks/Eschatology%20101%20-%20Matthew%2024%20(future%20or%20past).odp" target="_blank">Matthew 24</a>|Why Jesus is not a false prophet
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Slide%20Decks/Eschatology%20101%20-%20Zechariah%2014%20(future%20or%20past).odp" target="_blank">Zechariah 14</a>|Why the Mount of Olives was split before AD 70
 
+**Notes on Islam**
+File | Description
+--|--|
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/Notes%20on%20Islam/Islam_Notes.odt" target="_blank">Zechariah 14</a>|Why the Mount of Olives was split before AD 70
+
