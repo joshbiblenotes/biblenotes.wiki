@@ -1,0 +1,4 @@
+Welcome to the biblenotes wiki!
+https://opentheo.org
+
+[Church is Israel](https://github.com/grooveslayer/biblenotes/blob/main/SummarySheets/Church%20is%20Israel-20250630.pdf)
