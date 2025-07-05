@@ -17,6 +17,15 @@ File | Description
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/Zechariah%2014-20250526.pdf" target="_blank">Zechariah 14 Fulfilled</a>|The Bible does not teach Jesus will split the mount of Olives
 <a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/SummarySheets/messianic_era_kingdom_age_fulfilled_in_new_testament.pdf" target="_blank">Messianic Kingdom Age Fulfillments</a>|Steve Gregg's chart
 
+**PDF Documents:**
+File | Description
+--|--|
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Daniel's%2070th%20week%20not%20postponed.pdf" target="_blank">Daniel's 70th week</a>|Not postponed
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Ezekiel%2040-47%20%2B%20the%20DISP%20premillenial%20temple.pdf" target="_blank">Ezekiel 40-48</a>|Ezekiel 40-48
+<a href="https://raw.githubusercontent.com/grooveslayer/biblenotes/main/PDF%20Documents/Jesus%20the%20true%20Israel.pdf" target="_blank">Jesus is true Israel</a>|Israel does not replace Jesus
+
+
+
 
 
 
