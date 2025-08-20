@@ -8,6 +8,9 @@ Book | Chapter | Verses | Link | Content
 Matthew|24|1-34|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Matthew/Matthew%2024%3B1-34.odt" target="_blank">Link</a>|AD 70 Predicted
 Matthew|24|35-51|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Matthew/Matthew%2024%3B35-51.odt" target="_blank">Link</a>|Jesus' Return Predicted
 
+Luke|17|20-37|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Luke/Luke%2017%3B20-37.odt" target="_blank">Link</a>|Jesus' Return Predicted
+Luke|21|35-51|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Luke/Luke%2021%3B35-51.odt" target="_blank">Link</a>|AD 70 Predicted
+
 **Summary PDF Charts:**
 File | Description
 --|--|
