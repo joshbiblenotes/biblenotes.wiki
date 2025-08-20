@@ -4,7 +4,7 @@ No attribution necessary.
 
 **Bible Notes:**
 Book | Chapter | Verses | Link | Content
---|--|--|--|
+--|--|--|--|--|
 Matthew|24|1-34|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Matthew/Matthew%2024%3B1-34.odt" target="_blank">Link</a>|AD 70 Predicted
 
 **Summary PDF Charts:**
