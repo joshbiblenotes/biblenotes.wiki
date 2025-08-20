@@ -3,7 +3,7 @@ All content is free to download and use.
 No attribution necessary.
 
 **Bible Notes:**
-Book | Chapter | Verses
+Book | Chapter | Verses | Link
 --|--|--|--|
 Matthew|24|1-34|<a href="https://github.com/joshbiblenotes/biblenotes/blob/main/BibleNotes/Matthew/Matthew%2024%3B1-34.odt" target="_blank">Link</a>
 
