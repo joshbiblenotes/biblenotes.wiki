@@ -6,7 +6,7 @@ No attribution necessary.
 Book | Chapter | Verses | Link | Content
 --|--|--|--|--|
 Matthew|24|1-34|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Matthew/Matthew%2024%3B1-34.odt" target="_blank">Link</a>|AD 70 Predicted
-Matthew|24|35-51|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Matthew/Matthew%2024%3B35-51.odt" target="_blank">Link</a>|AD 70 Predicted
+Matthew|24|35-51|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Matthew/Matthew%2024%3B35-51.odt" target="_blank">Link</a>|Jesus' Return Predicted
 
 **Summary PDF Charts:**
 File | Description
