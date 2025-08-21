@@ -14,7 +14,7 @@ if holding a false belief is okay to do. Most people
 don't seem to do it on purpose.
 
 Christ is King, and that can easily be asserted by 
-the impossibility of any worldview that the Christian 
+the impossibility of any worldview than the Christian 
 one being possible based on their own standards.
 Some of the literature on this wiki go into how that 
 simple-sounding claim can be defended.
