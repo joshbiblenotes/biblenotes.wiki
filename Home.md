@@ -13,7 +13,7 @@ Luke|21|5-38|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenote
 **Topic: Calvinism**
 Title: | pdf | doc | Description
 --|--|--|--|
-TULI(T)|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20Overview.pdf" target="_blank">pdf link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20Overview.odt" target="_blank">doc link</a>|Overview of Calvinist Concepts
+Overview|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20Overview.pdf" target="_blank">pdf link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20Overview.odt" target="_blank">doc link</a>|Overview of Calvinist Concepts
 (T)ULIP|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20(T)ULIP.pdf" target="_blank">pdf link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20(T)ULIP.odt" target="_blank">doc link</a>|Total Depravity
 T(U)LIP|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%T(U)LIP.pdf" target="_blank">pdf link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20T(U)LIP.odt" target="_blank">doc link</a>|Unconditional Election
 TU(L)IP|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20TU(L)IP.pdf" target="_blank">pdf link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20TU(L)IP.odt" target="_blank">doc link</a>|Limited Atonement
