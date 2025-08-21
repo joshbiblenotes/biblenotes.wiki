@@ -10,6 +10,11 @@ Matthew|24|35-51|<a href="https://raw.githubusercontent.com/joshbiblenotes/bible
 Luke|17|20-37|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Luke/Luke%2017%3B20-37.odt" target="_blank">Link</a>|Jesus' Return Predicted
 Luke|21|5-38|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/BibleNotes/Luke/Luke%2021%3B5-38.odt" target="_blank">Link</a>|AD 70 Predicted
 
+**Topic: Calvinism**
+Title: | pdf | doc | Description
+--|--|--|--|
+TULI(P)|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/blob/main/Topics/Calvinism/Calvinism%20TULI(P).pdf" target="_blank">Link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/blob/main/Topics/Calvinism/Calvinism%20TULI(P).odt" target="_blank">Link</a>|Perseverance of the Saints
+
 **Summary PDF Charts:**
 File | Description
 --|--|
