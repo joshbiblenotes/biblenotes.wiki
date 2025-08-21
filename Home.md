@@ -13,7 +13,7 @@ Luke|21|5-38|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenote
 **Topic: Calvinism**
 Title: | pdf | doc | Description
 --|--|--|--|
-TULI(P)|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/blob/main/Topics/Calvinism/Calvinism%20TULI(P).pdf" target="_blank">Link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/blob/main/Topics/Calvinism/Calvinism%20TULI(P).odt" target="_blank">Link</a>|Perseverance of the Saints
+TULI(P)|<a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20TULI(P).pdf" target="_blank">pdf link</a>| <a href="https://raw.githubusercontent.com/joshbiblenotes/biblenotes/main/Topics/Calvinism/Calvinism%20TULI(P).odt" target="_blank">doc link</a>|Perseverance of the Saints
 
 **Summary PDF Charts:**
 File | Description
