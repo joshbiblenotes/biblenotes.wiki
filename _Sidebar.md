@@ -12,3 +12,9 @@ But with a fuller analysis, one can only hold
 a false belief for so long before one must decide
 if holding a false belief is okay to do. Most people
 don't seem to do it on purpose.
+
+Christ is King, and that can easily be asserted by 
+the impossibility of any worldview that the Christian 
+one being possible based on their own standards.
+Some of the literature on this wiki go into how that 
+simple-sounding claim can be defended.
